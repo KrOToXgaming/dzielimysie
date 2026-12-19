@@ -1,0 +1,15 @@
+{
+  "name": "DzielimySię",
+  "short_name": "DzielimySię",
+  "description": "Rozliczaj się ze współlokatorami bez kłótni.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FF7A00",
+  "theme_color": "#FF7A00",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
